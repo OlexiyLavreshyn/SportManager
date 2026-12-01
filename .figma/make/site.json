@@ -1,0 +1,10 @@
+{
+  "description": "Effortlessly convert markdown files into beautifully formatted documents, streamlining content creation for writers, developers, and marketers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
